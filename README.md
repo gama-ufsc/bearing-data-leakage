@@ -220,6 +220,11 @@ configs
 For questions, issues, or suggestions related to this repository, please open an issue or contact the authors via e-mail (joaopaulovieirajpv@gmail.com, victor.bauler@gmail.com). 
 
 ## Citation
+
+[![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/gama-ufsc/bearing-data-leakage/main/citations/badge.json)](https://doi.org/10.1016/j.ymssp.2026.114640)
+
+![Citations over time](citations/citations.svg)
+
 If you find this work useful, please cite our paper:
 
 ```bibtex
