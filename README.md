@@ -8,6 +8,10 @@ Published in Mechanical Systems and Signal Processing, 2026
 
 📄 [Official Journal Version](https://doi.org/10.1016/j.ymssp.2026.114640) | 🔗 [arXiv Preprint](https://arxiv.org/abs/2509.22267)
 
+[![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/gama-ufsc/bearing-data-leakage/main/citations/badge.json)](https://doi.org/10.1016/j.ymssp.2026.114640)
+
+![Citations over time](citations/citations.svg)
+
 The codebase enables reproducible data preprocessing, feature extraction, dataset splitting, model training, and evaluation with the methodology described in the paper. 
 
 ---
@@ -220,10 +224,6 @@ configs
 For questions, issues, or suggestions related to this repository, please open an issue or contact the authors via e-mail (joaopaulovieirajpv@gmail.com, victor.bauler@gmail.com). 
 
 ## Citation
-
-[![Citations](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/gama-ufsc/bearing-data-leakage/main/citations/badge.json)](https://doi.org/10.1016/j.ymssp.2026.114640)
-
-![Citations over time](citations/citations.svg)
 
 If you find this work useful, please cite our paper:
 
